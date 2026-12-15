@@ -11,16 +11,16 @@ export const site = {
   github: 'https://github.com/madnimba',
   location: 'Dhaka, Bangladesh',
   // Portrait: files live in src/static/.
-  photo: 'portrait.jpg',
-  photoSmall: 'portrait-600.jpg',
+  photo: 'portrait-head.jpg',
   photoCaption: 'Presenting my poster at AAAI-26 in Singapore.',
   highlight: {
     title: 'Generation Google Scholar, Asia-Pacific 2024',
     text: 'The only woman from Bangladesh to receive the Generation Google Scholarship in 2024.',
   },
+  title: 'PhD Aspirant · Lecturer, BRAC University, Bangladesh',
   interests: ['Security and privacy of systems', 'Trustworthy AI'],
   description:
-    'Jarin Tasneem is a researcher in security and privacy of systems and trustworthy AI, working on Byzantine attacks and defenses in federated learning and on the security of LLM agent systems.',
+    'Jarin Tasneem is a PhD aspirant and Lecturer at BRAC University, Bangladesh, researching security and privacy of systems and trustworthy AI, working on Byzantine attacks and defenses in federated learning and on the security of LLM agent systems.',
   lede:
     'I study how federated learning systems and LLM agents fail when some of the parties they rely on are adversarial, and how to defend them.',
   roles: [

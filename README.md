@@ -4,7 +4,6 @@ A static, dependency-free website. All content lives in one file; a small Node s
 
 ```
 src/content.mjs    ← edit this: bio, papers, abstracts, news, awards, CV
-src/figures.mjs    ← SVG schematics (home illustration + one per paper)
 src/build.mjs      ← page templates; writes the site into site/
 src/static/        ← style.css, site.js, favicon.svg (copied to site/assets/)
 site/              ← generated output — this is what gets deployed
@@ -25,9 +24,8 @@ You can also open `site/index.html` directly in a browser.
 
 - **New paper**: add an object to `papers` (slug, title, authors, status, venue, thrust, abstract, …). Its page,
   its publications entry, its CV line and its links on the home and research pages are all generated.
-  A figure is optional: add a function to `figures` in `src/figures.mjs` under the same slug.
 - **Status change** (e.g. accepted): set `status: 'published'`, update `venue`, add a `links` entry and `bib`.
-- **Portrait**: put `portrait.jpg` in `src/static/` and set `site.photo = 'portrait.jpg'`.
+- **Portrait**: replace `src/static/portrait-head.jpg` (or point `site.photo` at a new file there).
 - **Domain**: set `site.siteUrl` (e.g. `https://jarintasneem.github.io`) to get canonical URLs and `sitemap.xml`.
 
 ## Deploy

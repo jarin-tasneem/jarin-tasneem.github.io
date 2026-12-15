@@ -4,117 +4,68 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gonit Agent · Jarin Tasneem</title>
-<meta name="claude:search" content="Research paper page with the full abstract, a schematic figure, key results and paper details: Gonit Agent: A Multi-Agent Post-Training Framework for Advanced Bengali Mathematical Reasoning.">
+<meta name="claude:search" content="Paper page with the full abstract, authors, venue and details: Gonit Agent: A Multi-Agent Post-Training Framework for Advanced Bengali Mathematical Reasoning.">
 <meta name="description" content="Generator, verifier and refiner LoRA adapters on one shared 7B backbone, trained from tree-structured rollouts, raise Bengali math accuracy by more than ten points.">
 <meta name="author" content="Jarin Tasneem">
+<link rel="canonical" href="https://jarin-tasneem.github.io/research/gonit-agent.html">
+<meta property="og:url" content="https://jarin-tasneem.github.io/research/gonit-agent.html">
+<meta property="og:image" content="https://jarin-tasneem.github.io/assets/portrait-head.jpg">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Gonit Agent · Jarin Tasneem">
 <meta property="og:description" content="Generator, verifier and refiner LoRA adapters on one shared 7B backbone, trained from tree-structured rollouts, raise Bengali math accuracy by more than ten points.">
 <meta property="og:site_name" content="Jarin Tasneem">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0d0e18" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#121316" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap">
 <link rel="stylesheet" href="../assets/style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Gonit Agent: A Multi-Agent Post-Training Framework for Advanced Bengali Mathematical Reasoning","name":"Gonit Agent: A Multi-Agent Post-Training Framework for Advanced Bengali Mathematical Reasoning","author":[{"@type":"Person","name":"Jarin Tasneem"},{"@type":"Person","name":"S. Pandit"}],"abstract":"Bengali math-reasoning models still trail English models of similar size, and single-pass generation gives them no way to catch their own errors. We present Gonit-Agent, a post-training pipeline built on GanitLLM. It splits reasoning into three roles (generator, verifier, and refiner), each trained as a separate LoRA adapter on one shared 7B backbone. Training data is produced automatically: tree-structured rollouts are scored by exact-match final answers, and credit flows backward from leaf correctness to earlier verifier and generator decisions. These scored trajectories provide fine-tuning data for all three roles and DPO preference pairs for the verifier and refiner.\n\nOn a Bengali translation of MGSM and on a held-out Somadhan test set, Gonit-Agent raises accuracy from 61.2% to 72.8% and from 48.5% to 59.1%, respectively. It outperforms self-consistency with 8 samples at the same inference cost by 4.3 points. Ablations show the verifier contributes most of the gain: removing it costs 7.9 points, while removing the refiner costs 2.6. The adapters add only 1.4% to the parameter count. We release code, adapters, and 38K valued trajectories.","keywords":"Mathematical reasoning, Bengali, Multi-agent LLMs, LoRA, DPO, Post-training"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Gonit Agent: A Multi-Agent Post-Training Framework for Advanced Bengali Mathematical Reasoning","author":[{"@type":"Person","name":"Jarin Tasneem"},{"@type":"Person","name":"S. Pandit"}],"abstract":"Bengali math-reasoning models still trail English models of similar size, and single-pass generation gives them no way to catch their own errors. We present Gonit-Agent, a post-training pipeline built on GanitLLM. It splits reasoning into three roles (generator, verifier, and refiner), each trained as a separate LoRA adapter on one shared 7B backbone. Training data is produced automatically: tree-structured rollouts are scored by exact-match final answers, and credit flows backward from leaf correctness to earlier verifier and generator decisions. These scored trajectories provide fine-tuning data for all three roles and DPO preference pairs for the verifier and refiner.\n\nOn a Bengali translation of MGSM and on a held-out Somadhan test set, Gonit-Agent raises accuracy from 61.2% to 72.8% and from 48.5% to 59.1%, respectively. It outperforms self-consistency with 8 samples at the same inference cost by 4.3 points. Ablations show the verifier contributes most of the gain: removing it costs 7.9 points, while removing the refiner costs 2.6. The adapters add only 1.4% to the parameter count. We release code, adapters, and 38K valued trajectories.","keywords":"Mathematical reasoning, Bengali, Multi-agent LLMs, LoRA, DPO, Post-training"}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="../index.html">Jarin Tasneem</a>
-    <nav class="nav scroll" aria-label="Primary"><a href="../research.html" aria-current="page">Research</a><a href="../publications.html">Publications</a><a href="../experience.html">Experience</a><a href="../teaching.html">Teaching</a><a href="../about.html">About</a></nav>
+    <nav class="nav" aria-label="Primary"><a href="../research.html" aria-current="page">Research</a><a href="../publications.html">Publications</a><a href="../experience.html">Experience</a><a href="../teaching.html">Teaching</a><a href="../about.html">About</a></nav>
   </div>
 </header>
-<main id="main">
+<main id="main" class="wrap">
 
 <article>
-<header class="phead band paper-head">
-  <div class="wrap">
-    <p class="crumbs"><a href="../research.html">Research</a><span aria-hidden="true">/</span><a href="../research.html#reliable-reasoning">Reliable reasoning in language models</a></p>
-    <p class="pmeta"><span class="tag review">Under review</span><span class="muted">Under review at TMLR</span></p>
-    <h1>Gonit Agent: A Multi-Agent Post-Training Framework for Advanced Bengali Mathematical Reasoning</h1>
-    <p class="authors big"><strong>J. Tasneem</strong>, S. Pandit</p>
-    
-  </div>
+<header class="phead paper-head">
+  <p class="crumbs"><a href="../research.html">Research</a> / <a href="../research.html#reliable-reasoning">Reliable reasoning in language models</a></p>
+  <h1>Gonit Agent: A Multi-Agent Post-Training Framework for Advanced Bengali Mathematical Reasoning</h1>
+  <p class="authors"><strong>J. Tasneem</strong>, S. Pandit</p>
+  <p class="venue">Under review at TMLR</p>
+  
 </header>
-<div class="wrap paper">
-  <div class="abstract">
-    <h2>Abstract</h2>
-    <p>Bengali math-reasoning models still trail English models of similar size, and single-pass generation gives them no way to catch their own errors. We present Gonit-Agent, a post-training pipeline built on GanitLLM. It splits reasoning into three roles (generator, verifier, and refiner), each trained as a separate LoRA adapter on one shared 7B backbone. Training data is produced automatically: tree-structured rollouts are scored by exact-match final answers, and credit flows backward from leaf correctness to earlier verifier and generator decisions. These scored trajectories provide fine-tuning data for all three roles and DPO preference pairs for the verifier and refiner.</p><p>On a Bengali translation of MGSM and on a held-out Somadhan test set, Gonit-Agent raises accuracy from 61.2% to 72.8% and from 48.5% to 59.1%, respectively. It outperforms self-consistency with 8 samples at the same inference cost by 4.3 points. Ablations show the verifier contributes most of the gain: removing it costs 7.9 points, while removing the refiner costs 2.6. The adapters add only 1.4% to the parameter count. We release code, adapters, and 38K valued trajectories.</p>
-  </div>
-  <aside class="notes" aria-label="Paper details">
-    <dl>
-      <dt>Status</dt><dd>Under review</dd>
-      <dt>Venue</dt><dd>Under review at TMLR</dd>
-      <dt>Authors</dt><dd><strong>J. Tasneem</strong>, S. Pandit</dd>
-      <dt>Research thrust</dt><dd><a href="../research.html#reliable-reasoning">Reliable reasoning in language models</a></dd>
-      
-      <dt>Keywords</dt><dd><ul class="kw"><li>Mathematical reasoning</li><li>Bengali</li><li>Multi-agent LLMs</li><li>LoRA</li><li>DPO</li><li>Post-training</li></ul></dd>
-      
-    </dl>
-  </aside>
-</div>
-<div class="wrap after">
-  
-<figure class="fig wide" id="figure">
-  <div class="scroll fig-box"><svg class="svg" viewBox="0 0 760 280" role="img" aria-label="Left: generator, verifier and refiner LoRA adapters on one shared 7B backbone turn a problem into an answer. Right: a rollout tree whose leaves are scored correct or incorrect, with credit flowing back to earlier decisions."><text x="16" y="28" class="tb">Three roles, one backbone</text><text x="16" y="99">Problem</text><line x1="72" y1="94" x2="86" y2="94" class="s-mut" stroke-width="1.6" fill="none"/><polygon points="94,94 86,90.4 86,97.6" class="f-mut"/><rect x="96" y="72" width="80" height="44" rx="6" class="f-ink"/><text x="136" y="99" class="ti tb" text-anchor="middle">Generator</text><line x1="176" y1="94" x2="190" y2="94" class="s-mut" stroke-width="1.6" fill="none"/><polygon points="198,94 190,90.4 190,97.6" class="f-mut"/><line x1="136" y1="116" x2="136" y2="130" class="s-acc" stroke-width="1.5" fill="none"/><rect x="108" y="130" width="56" height="22" rx="4" class="f-accs s-acc"/><text x="136" y="146" class="ta" text-anchor="middle">LoRA</text><line x1="136" y1="152" x2="136" y2="186" class="s-mut" stroke-width="1.5" fill="none" stroke-dasharray="3 3"/><rect x="200" y="72" width="80" height="44" rx="6" class="f-ink"/><text x="240" y="99" class="ti tb" text-anchor="middle">Verifier</text><line x1="280" y1="94" x2="294" y2="94" class="s-mut" stroke-width="1.6" fill="none"/><polygon points="302,94 294,90.4 294,97.6" class="f-mut"/><line x1="240" y1="116" x2="240" y2="130" class="s-acc" stroke-width="1.5" fill="none"/><rect x="212" y="130" width="56" height="22" rx="4" class="f-accs s-acc"/><text x="240" y="146" class="ta" text-anchor="middle">LoRA</text><line x1="240" y1="152" x2="240" y2="186" class="s-mut" stroke-width="1.5" fill="none" stroke-dasharray="3 3"/><rect x="304" y="72" width="80" height="44" rx="6" class="f-ink"/><text x="344" y="99" class="ti tb" text-anchor="middle">Refiner</text><line x1="344" y1="116" x2="344" y2="130" class="s-acc" stroke-width="1.5" fill="none"/><rect x="316" y="130" width="56" height="22" rx="4" class="f-accs s-acc"/><text x="344" y="146" class="ta" text-anchor="middle">LoRA</text><line x1="344" y1="152" x2="344" y2="186" class="s-mut" stroke-width="1.5" fill="none" stroke-dasharray="3 3"/><line x1="384" y1="94" x2="396" y2="94" class="s-mut" stroke-width="1.6" fill="none"/><polygon points="404,94 396,90.4 396,97.6" class="f-mut"/><text x="408" y="99">Answer</text><rect x="80" y="186" width="320" height="46" rx="8" class="f-p2"/><text x="240" y="214" class="tb" text-anchor="middle">Shared 7B backbone (GanitLLM)</text><text x="240" y="262" class="tm" text-anchor="middle">Adapters add 1.4% to the parameter count</text><line x1="470" y1="16" x2="470" y2="274" class="s-rule" stroke-width="1" fill="none"/><text x="488" y="28" class="tb">Tree-structured rollouts</text><line x1="640" y1="64" x2="590" y2="120" class="s-mut" stroke-width="1.5" fill="none"/><line x1="640" y1="64" x2="690" y2="120" class="s-mut" stroke-width="1.5" fill="none"/><line x1="590" y1="120" x2="565" y2="180" class="s-mut" stroke-width="1.5" fill="none"/><line x1="590" y1="120" x2="615" y2="180" class="s-mut" stroke-width="1.5" fill="none"/><line x1="690" y1="120" x2="665" y2="180" class="s-mut" stroke-width="1.5" fill="none"/><line x1="690" y1="120" x2="715" y2="180" class="s-mut" stroke-width="1.5" fill="none"/><circle cx="640" cy="64" r="9" class="f-ink"/><circle cx="590" cy="120" r="9" class="f-mut"/><circle cx="690" cy="120" r="9" class="f-mut"/><circle cx="565" cy="180" r="9" class="f-acc"/><text x="565" y="212" class="ta tb" text-anchor="middle">✓</text><circle cx="615" cy="180" r="8" class="f-bg s-ink"/><text x="615" y="212" class="tm" text-anchor="middle">✗</text><circle cx="665" cy="180" r="8" class="f-bg s-ink"/><text x="665" y="212" class="tm" text-anchor="middle">✗</text><circle cx="715" cy="180" r="9" class="f-acc"/><text x="715" y="212" class="ta tb" text-anchor="middle">✓</text><text x="488" y="68" class="tm">problem</text><text x="488" y="124" class="tm">generator</text><text x="488" y="176" class="tm">verifier</text><text x="488" y="192" class="tm">+ refiner</text><path d="M715 166 Q752 96 659.7 68.3" class="s-acc" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/><polygon points="652,66 658.6,71.7 660.7,64.9" class="f-acc"/><text x="640" y="240" class="tm" text-anchor="middle">scored by exact-match answers</text><text x="640" y="262" class="ta" text-anchor="middle">credit flows back to earlier decisions</text></svg></div>
-  <figcaption>Schematic. Generator, verifier and refiner are separate LoRA adapters on one shared 7B backbone. Training data comes from tree-structured rollouts scored by exact-match final answers, with credit flowing back to earlier decisions.</figcaption>
-</figure>
-  <section class="results-sec" aria-labelledby="res-h"><h2 id="res-h">Results at a glance</h2><div class="results"><div class="chart"><h3>Accuracy (%)</h3><p class="g-label">Bengali MGSM</p>
-      <div class="row">
-        <span class="lab">Baseline</span>
-        <span class="track"><span class="fill" style="width:61.2%"></span></span>
-        <span class="val">61.2</span>
-      </div>
-      <div class="row">
-        <span class="lab">Gonit-Agent</span>
-        <span class="track"><span class="fill acc" style="width:72.8%"></span></span>
-        <span class="val">72.8</span>
-      </div><p class="g-label">Somadhan (held-out)</p>
-      <div class="row">
-        <span class="lab">Baseline</span>
-        <span class="track"><span class="fill" style="width:48.5%"></span></span>
-        <span class="val">48.5</span>
-      </div>
-      <div class="row">
-        <span class="lab">Gonit-Agent</span>
-        <span class="track"><span class="fill acc" style="width:59.1%"></span></span>
-        <span class="val">59.1</span>
-      </div></div><div class="chart"><h3>Ablation: accuracy lost when a role is removed (points)</h3>
-      <div class="row">
-        <span class="lab">Verifier</span>
-        <span class="track"><span class="fill acc" style="width:79.0%"></span></span>
-        <span class="val">7.9</span>
-      </div>
-      <div class="row">
-        <span class="lab">Refiner</span>
-        <span class="track"><span class="fill" style="width:26.0%"></span></span>
-        <span class="val">2.6</span>
-      </div></div><div class="figs wide" style="--cols:3"><div><b>+4.3 pts</b><span>over self-consistency with 8 samples, at the same inference cost</span></div><div><b>1.4%</b><span>added parameters for all three adapters</span></div><div><b>38K</b><span>valued trajectories released with code and adapters</span></div></div></div></section>
-  
-  <nav class="pager" aria-label="More research">
-    <a class="prev" href="latent-cluster-reassignment.html"><small>Previous</small>Consistent Latent-Cluster Reassignment</a>
-    <a class="next" href="driftghost.html"><small>Next</small>DriftGhost</a>
-  </nav>
-</div>
+<section class="abstract" aria-labelledby="abs-h">
+  <h2 id="abs-h">Abstract</h2>
+  <p>Bengali math-reasoning models still trail English models of similar size, and single-pass generation gives them no way to catch their own errors. We present Gonit-Agent, a post-training pipeline built on GanitLLM. It splits reasoning into three roles (generator, verifier, and refiner), each trained as a separate LoRA adapter on one shared 7B backbone. Training data is produced automatically: tree-structured rollouts are scored by exact-match final answers, and credit flows backward from leaf correctness to earlier verifier and generator decisions. These scored trajectories provide fine-tuning data for all three roles and DPO preference pairs for the verifier and refiner.</p><p>On a Bengali translation of MGSM and on a held-out Somadhan test set, Gonit-Agent raises accuracy from 61.2% to 72.8% and from 48.5% to 59.1%, respectively. It outperforms self-consistency with 8 samples at the same inference cost by 4.3 points. Ablations show the verifier contributes most of the gain: removing it costs 7.9 points, while removing the refiner costs 2.6. The adapters add only 1.4% to the parameter count. We release code, adapters, and 38K valued trajectories.</p>
+</section>
+<section class="sec" aria-labelledby="det-h">
+  <h2 id="det-h">Details</h2>
+  <dl class="details">
+    <dt>Research area</dt><dd><a href="../research.html#reliable-reasoning">Reliable reasoning in language models</a></dd>
+    
+    <dt>Keywords</dt><dd>Mathematical reasoning, Bengali, Multi-agent LLMs, LoRA, DPO, Post-training</dd>
+    
+  </dl>
+</section>
+
+<nav class="pager" aria-label="More research">
+  <a class="prev" href="latent-cluster-reassignment.html"><small>Previous</small>Consistent Latent-Cluster Reassignment</a>
+  <a class="next" href="driftghost.html"><small>Next</small>DriftGhost</a>
+</nav>
 </article>
 </main>
 <footer class="foot">
   <div class="wrap">
-    <div>
-      <p class="foot-name">Jarin Tasneem</p>
-      <p>Security and privacy of systems · Trustworthy AI</p>
-    </div>
-    <ul class="foot-links">
-      <li><a href="mailto:jarintasneem248@gmail.com">jarintasneem248@gmail.com</a></li>
-      <li><a href="https://scholar.google.com/citations?user=Gl9Eti8AAAAJ&amp;hl=en" rel="noopener">Google Scholar</a></li>
-      <li><a href="https://github.com/madnimba" rel="noopener">GitHub</a></li>
-    </ul>
-    <p class="foot-small">© 2026 Jarin Tasneem · Last updated December 2026</p>
+    <p>© 2026 Jarin Tasneem · Last updated December 2026</p>
+    <p class="fl"><a href="mailto:jarintasneem248@gmail.com">Email</a><a href="https://scholar.google.com/citations?user=Gl9Eti8AAAAJ&amp;hl=en" rel="noopener">Google Scholar</a><a href="https://github.com/madnimba" rel="noopener">GitHub</a></p>
   </div>
 </footer>
 <script src="../assets/site.js" defer></script>

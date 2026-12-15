@@ -4,87 +4,68 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AgentRain · Jarin Tasneem</title>
-<meta name="claude:search" content="Research paper page with the full abstract, a schematic figure, key results and paper details: AgentRain: Check-Then-Act Races in MCP Servers and LLM Agent Frameworks.">
+<meta name="claude:search" content="Paper page with the full abstract, authors, venue and details: AgentRain: Check-Then-Act Races in MCP Servers and LLM Agent Frameworks.">
 <meta name="description" content="The first measurement study of check-then-act races in MCP servers and agent frameworks: 137 race-prone check–action pairs in 88 of 412 servers, exploited end-to-end through real agents.">
 <meta name="author" content="Jarin Tasneem">
+<link rel="canonical" href="https://jarin-tasneem.github.io/research/agentrain.html">
+<meta property="og:url" content="https://jarin-tasneem.github.io/research/agentrain.html">
+<meta property="og:image" content="https://jarin-tasneem.github.io/assets/portrait-head.jpg">
 <meta property="og:type" content="article">
 <meta property="og:title" content="AgentRain · Jarin Tasneem">
 <meta property="og:description" content="The first measurement study of check-then-act races in MCP servers and agent frameworks: 137 race-prone check–action pairs in 88 of 412 servers, exploited end-to-end through real agents.">
 <meta property="og:site_name" content="Jarin Tasneem">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0d0e18" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#121316" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;1,400&display=swap">
 <link rel="stylesheet" href="../assets/style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"AgentRain: Check-Then-Act Races in MCP Servers and LLM Agent Frameworks","name":"AgentRain: Check-Then-Act Races in MCP Servers and LLM Agent Frameworks","author":[{"@type":"Person","name":"Jarin Tasneem"},{"@type":"Person","name":"M. Z. M. S. Sowdha"},{"@type":"Person","name":"M. A. Adnan"}],"abstract":"LLM agents increasingly act through Model Context Protocol (MCP) servers and agent frameworks that enforce budgets, quotas, approvals, sharing rules, and revocation. These checks are often made in one tool call and acted on in another, leaving a window in which the permission may no longer hold.\n\nWe present the first measurement study of such check-then-act races. We analyzed 412 open-source MCP servers and 9 agent frameworks. Our detector tracks permission checks and agent actions across tool calls, and it found 137 race-prone check–action pairs in 88 servers (21%). Of these, 61% exist only because an agent is in the loop: the check and the action are separate tool calls, or the model’s reasoning time widens the window. Agent reasoning extends the median race window from 4 ms with ordinary clients to 2.7 s.\n\nWe exploited races end-to-end through real agents under three threat models: a malicious co-agent on a shared server, a content-only prompt injection that triggers parallel tool calls, and a principal acting across sessions. These exploits overspent budgets by up to 40×, bypassed revoked approvals, and leaked documents whose sharing had been withdrawn. As we predicted, strict per-server isolation closes 0 of the 47 races that span multiple tool calls or servers. We disclosed all findings to maintainers; 23 issues have been fixed and 6 CVEs assigned.","keywords":"Model Context Protocol, LLM agents, Race conditions, TOCTOU, Measurement study"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"AgentRain: Check-Then-Act Races in MCP Servers and LLM Agent Frameworks","author":[{"@type":"Person","name":"Jarin Tasneem"},{"@type":"Person","name":"M. Z. M. S. Sowdha"},{"@type":"Person","name":"M. A. Adnan"}],"abstract":"LLM agents increasingly act through Model Context Protocol (MCP) servers and agent frameworks that enforce budgets, quotas, approvals, sharing rules, and revocation. These checks are often made in one tool call and acted on in another, leaving a window in which the permission may no longer hold.\n\nWe present the first measurement study of such check-then-act races. We analyzed 412 open-source MCP servers and 9 agent frameworks. Our detector tracks permission checks and agent actions across tool calls, and it found 137 race-prone check–action pairs in 88 servers (21%). Of these, 61% exist only because an agent is in the loop: the check and the action are separate tool calls, or the model’s reasoning time widens the window. Agent reasoning extends the median race window from 4 ms with ordinary clients to 2.7 s.\n\nWe exploited races end-to-end through real agents under three threat models: a malicious co-agent on a shared server, a content-only prompt injection that triggers parallel tool calls, and a principal acting across sessions. These exploits overspent budgets by up to 40×, bypassed revoked approvals, and leaked documents whose sharing had been withdrawn. As we predicted, strict per-server isolation closes 0 of the 47 races that span multiple tool calls or servers. We disclosed all findings to maintainers; 23 issues have been fixed and 6 CVEs assigned.","keywords":"Model Context Protocol, LLM agents, Race conditions, TOCTOU, Measurement study"}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="../index.html">Jarin Tasneem</a>
-    <nav class="nav scroll" aria-label="Primary"><a href="../research.html" aria-current="page">Research</a><a href="../publications.html">Publications</a><a href="../experience.html">Experience</a><a href="../teaching.html">Teaching</a><a href="../about.html">About</a></nav>
+    <nav class="nav" aria-label="Primary"><a href="../research.html" aria-current="page">Research</a><a href="../publications.html">Publications</a><a href="../experience.html">Experience</a><a href="../teaching.html">Teaching</a><a href="../about.html">About</a></nav>
   </div>
 </header>
-<main id="main">
+<main id="main" class="wrap">
 
 <article>
-<header class="phead band paper-head">
-  <div class="wrap">
-    <p class="crumbs"><a href="../research.html">Research</a><span aria-hidden="true">/</span><a href="../research.html#agent-security">Security of LLM agent systems</a></p>
-    <p class="pmeta"><span class="tag review">Under review</span><span class="muted">Under review at IEEE S&amp;P</span></p>
-    <h1>AgentRain: Check-Then-Act Races in MCP Servers and LLM Agent Frameworks</h1>
-    <p class="authors big"><strong>J. Tasneem</strong>, M. Z. M. S. Sowdha, M. A. Adnan</p>
-    
-  </div>
+<header class="phead paper-head">
+  <p class="crumbs"><a href="../research.html">Research</a> / <a href="../research.html#agent-security">Security of LLM agent systems</a></p>
+  <h1>AgentRain: Check-Then-Act Races in MCP Servers and LLM Agent Frameworks</h1>
+  <p class="authors"><strong>J. Tasneem</strong>, M. Z. M. S. Sowdha, M. A. Adnan</p>
+  <p class="venue">Under review at IEEE S&amp;P</p>
+  
 </header>
-<div class="wrap paper">
-  <div class="abstract">
-    <h2>Abstract</h2>
-    <p>LLM agents increasingly act through Model Context Protocol (MCP) servers and agent frameworks that enforce budgets, quotas, approvals, sharing rules, and revocation. These checks are often made in one tool call and acted on in another, leaving a window in which the permission may no longer hold.</p><p>We present the first measurement study of such check-then-act races. We analyzed 412 open-source MCP servers and 9 agent frameworks. Our detector tracks permission checks and agent actions across tool calls, and it found 137 race-prone check–action pairs in 88 servers (21%). Of these, 61% exist only because an agent is in the loop: the check and the action are separate tool calls, or the model’s reasoning time widens the window. Agent reasoning extends the median race window from 4 ms with ordinary clients to 2.7 s.</p><p>We exploited races end-to-end through real agents under three threat models: a malicious co-agent on a shared server, a content-only prompt injection that triggers parallel tool calls, and a principal acting across sessions. These exploits overspent budgets by up to 40×, bypassed revoked approvals, and leaked documents whose sharing had been withdrawn. As we predicted, strict per-server isolation closes 0 of the 47 races that span multiple tool calls or servers. We disclosed all findings to maintainers; 23 issues have been fixed and 6 CVEs assigned.</p>
-  </div>
-  <aside class="notes" aria-label="Paper details">
-    <dl>
-      <dt>Status</dt><dd>Under review</dd>
-      <dt>Venue</dt><dd>Under review at IEEE S&amp;P</dd>
-      <dt>Authors</dt><dd><strong>J. Tasneem</strong>, M. Z. M. S. Sowdha, M. A. Adnan</dd>
-      <dt>Research thrust</dt><dd><a href="../research.html#agent-security">Security of LLM agent systems</a></dd>
-      
-      <dt>Keywords</dt><dd><ul class="kw"><li>Model Context Protocol</li><li>LLM agents</li><li>Race conditions</li><li>TOCTOU</li><li>Measurement study</li></ul></dd>
-      <dt>Related work</dt><dd><ul class="rel"><li><a href="schedule-invariance.html">When the Schedule Decides</a></li></ul></dd>
-    </dl>
-  </aside>
-</div>
-<div class="wrap after">
-  
-<figure class="fig wide" id="figure">
-  <div class="scroll fig-box"><svg class="svg" viewBox="0 0 720 258" role="img" aria-label="Timeline. An LLM agent checks a permission in tool call 1 and acts in tool call 2. Between them, agent reasoning takes a median of 2.7 seconds instead of 4 milliseconds, and a concurrent actor revokes or spends the permission."><text x="16" y="95" class="tb">LLM agent</text><text x="16" y="178" class="tb">Concurrent</text><text x="16" y="196" class="tb">actor</text><text x="185" y="60" class="tm" text-anchor="middle">tool call 1</text><text x="625" y="60" class="tm" text-anchor="middle">tool call 2</text><rect x="130" y="70" width="110" height="40" rx="6" class="f-ink"/><text x="185" y="95" class="ti tb" text-anchor="middle">check</text><rect x="240" y="70" width="320" height="40" class="f-accs"/><text x="400" y="95" class="ta tb" text-anchor="middle">agent reasoning · median 2.7 s</text><rect x="560" y="70" width="130" height="40" rx="6" class="f-ink"/><text x="625" y="95" class="ti tb" text-anchor="middle">act</text><rect x="240" y="112" width="2" height="10" class="f-ink"/><text x="248" y="128" class="tm">ordinary client: 4 ms</text><rect x="350" y="160" width="150" height="40" rx="6" class="f-acc"/><text x="425" y="185" class="ti tb" text-anchor="middle">revoke or spend</text><line x1="425" y1="158" x2="425" y2="122" class="s-acc" stroke-width="1.6" fill="none" stroke-dasharray="4 3"/><polygon points="425,114 421.4,122 428.6,122" class="f-acc"/><text x="434" y="144" class="ta">permission no longer holds</text><line x1="130" y1="230" x2="692" y2="230" class="s-mut" stroke-width="1.6" fill="none"/><polygon points="700,230 692,226.4 692,233.6" class="f-mut"/><text x="700" y="250" class="tm" text-anchor="end">time</text></svg></div>
-  <figcaption>Schematic. A permission is checked in one tool call and used in another. The agent’s reasoning between the two widens the race window from a median of 4 ms with ordinary clients to 2.7 s, long enough for another actor to revoke or spend what was checked.</figcaption>
-</figure>
-  <section class="results-sec" aria-labelledby="res-h"><h2 id="res-h">Results at a glance</h2><div class="results"><div class="figs wide" style="--cols:3"><div><b>412</b><span>open-source MCP servers analyzed, plus 9 agent frameworks</span></div><div><b>137</b><span>race-prone check–action pairs, in 88 servers (21%)</span></div><div><b>61%</b><span>of those exist only because an agent is in the loop</span></div><div><b>40×</b><span>maximum budget overspend in end-to-end exploits</span></div><div><b>0 of 47</b><span>cross-call races closed by strict per-server isolation</span></div><div><b>6 CVEs</b><span>assigned after disclosure; 23 issues fixed</span></div></div></div></section>
-  
-  <nav class="pager" aria-label="More research">
-    <a class="prev" href="driftghost.html"><small>Previous</small>DriftGhost</a>
-    <a class="next" href="schedule-invariance.html"><small>Next</small>When the Schedule Decides</a>
-  </nav>
-</div>
+<section class="abstract" aria-labelledby="abs-h">
+  <h2 id="abs-h">Abstract</h2>
+  <p>LLM agents increasingly act through Model Context Protocol (MCP) servers and agent frameworks that enforce budgets, quotas, approvals, sharing rules, and revocation. These checks are often made in one tool call and acted on in another, leaving a window in which the permission may no longer hold.</p><p>We present the first measurement study of such check-then-act races. We analyzed 412 open-source MCP servers and 9 agent frameworks. Our detector tracks permission checks and agent actions across tool calls, and it found 137 race-prone check–action pairs in 88 servers (21%). Of these, 61% exist only because an agent is in the loop: the check and the action are separate tool calls, or the model’s reasoning time widens the window. Agent reasoning extends the median race window from 4 ms with ordinary clients to 2.7 s.</p><p>We exploited races end-to-end through real agents under three threat models: a malicious co-agent on a shared server, a content-only prompt injection that triggers parallel tool calls, and a principal acting across sessions. These exploits overspent budgets by up to 40×, bypassed revoked approvals, and leaked documents whose sharing had been withdrawn. As we predicted, strict per-server isolation closes 0 of the 47 races that span multiple tool calls or servers. We disclosed all findings to maintainers; 23 issues have been fixed and 6 CVEs assigned.</p>
+</section>
+<section class="sec" aria-labelledby="det-h">
+  <h2 id="det-h">Details</h2>
+  <dl class="details">
+    <dt>Research area</dt><dd><a href="../research.html#agent-security">Security of LLM agent systems</a></dd>
+    
+    <dt>Keywords</dt><dd>Model Context Protocol, LLM agents, Race conditions, TOCTOU, Measurement study</dd>
+    <dt>Related work</dt><dd><a href="schedule-invariance.html">When the Schedule Decides</a></dd>
+  </dl>
+</section>
+
+<nav class="pager" aria-label="More research">
+  <a class="prev" href="driftghost.html"><small>Previous</small>DriftGhost</a>
+  <a class="next" href="schedule-invariance.html"><small>Next</small>When the Schedule Decides</a>
+</nav>
 </article>
 </main>
 <footer class="foot">
   <div class="wrap">
-    <div>
-      <p class="foot-name">Jarin Tasneem</p>
-      <p>Security and privacy of systems · Trustworthy AI</p>
-    </div>
-    <ul class="foot-links">
-      <li><a href="mailto:jarintasneem248@gmail.com">jarintasneem248@gmail.com</a></li>
-      <li><a href="https://scholar.google.com/citations?user=Gl9Eti8AAAAJ&amp;hl=en" rel="noopener">Google Scholar</a></li>
-      <li><a href="https://github.com/madnimba" rel="noopener">GitHub</a></li>
-    </ul>
-    <p class="foot-small">© 2026 Jarin Tasneem · Last updated December 2026</p>
+    <p>© 2026 Jarin Tasneem · Last updated December 2026</p>
+    <p class="fl"><a href="mailto:jarintasneem248@gmail.com">Email</a><a href="https://scholar.google.com/citations?user=Gl9Eti8AAAAJ&amp;hl=en" rel="noopener">Google Scholar</a><a href="https://github.com/madnimba" rel="noopener">GitHub</a></p>
   </div>
 </footer>
 <script src="../assets/site.js" defer></script>
