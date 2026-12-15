@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Schedule Decides · Jarin Tasneem</title>
+<meta name="claude:search" content="Research paper page with the full abstract, a schematic figure, key results and paper details: When the Schedule Decides: Schedule Invariance and Schedule-Only Attacks in Multi-Agent LLM Systems.">
+<meta name="description" content="An adversary that controls only when messages are delivered can steer multi-agent LLM debate. We formalize schedule invariance and measure this steering power.">
+<meta name="author" content="Jarin Tasneem">
+<meta property="og:type" content="article">
+<meta property="og:title" content="When the Schedule Decides · Jarin Tasneem">
+<meta property="og:description" content="An adversary that controls only when messages are delivered can steer multi-agent LLM debate. We formalize schedule invariance and measure this steering power.">
+<meta property="og:site_name" content="Jarin Tasneem">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0e18" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"When the Schedule Decides: Schedule Invariance and Schedule-Only Attacks in Multi-Agent LLM Systems","name":"When the Schedule Decides: Schedule Invariance and Schedule-Only Attacks in Multi-Agent LLM Systems","author":[{"@type":"Person","name":"S. Pandit"},{"@type":"Person","name":"Jarin Tasneem"},{"@type":"Person","name":"M. A. Adnan"}],"abstract":"Multi-agent LLM systems increasingly deliberate asynchronously: rounds close on deadlines, or agents respond to messages as they arrive. Existing robustness fixes target permutation invariance, making a single aggregation step independent of message order. We argue that deliberation needs a stronger property, schedule invariance: the distribution of group outcomes should barely change across admissible delivery schedules. Permutation invariance at every step does not imply schedule invariance, because the schedule also decides what each agent has seen when it speaks, which changes the messages of later rounds. We formalize schedule invariance under partial synchrony for barrier, deadline and event-driven protocols. We then study schedule-only adversaries that cannot alter, forge, inject or drop messages but control delivery order and timing, such as an orchestrator or message-bus operator, and a rushing participant that waits to read the other agents’ messages before answering. We measure steering power, the attack’s success beyond what benign asynchrony already causes, using matched controls that separate scheduling effects from content effects, and we evaluate a ladder of defenses.\n\nIn a pilot with five GPT-4o-mini agents debating MMLU-Pro questions under a deadline protocol, a schedule-only orchestrator shifted the group’s final answer to an attacker-chosen option on 23% of questions, against an 8% baseline from random benign schedules. This shows steering power well above benign asynchrony. We are extending this to barrier and event-driven protocols and evaluating defenses.","keywords":"Multi-agent LLM systems, Asynchrony, Schedule invariance, Adversarial scheduling"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Jarin Tasneem</a>
+    <nav class="nav scroll" aria-label="Primary"><a href="../research.html" aria-current="page">Research</a><a href="../publications.html">Publications</a><a href="../experience.html">Experience</a><a href="../teaching.html">Teaching</a><a href="../about.html">About</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article>
+<header class="phead band paper-head">
+  <div class="wrap">
+    <p class="crumbs"><a href="../research.html">Research</a><span aria-hidden="true">/</span><a href="../research.html#agent-security">Security of LLM agent systems</a></p>
+    <p class="pmeta"><span class="tag progress">In progress</span></p>
+    <h1>When the Schedule Decides: Schedule Invariance and Schedule-Only Attacks in Multi-Agent LLM Systems</h1>
+    <p class="authors big">S. Pandit, <strong>J. Tasneem</strong>, M. A. Adnan</p>
+    
+  </div>
+</header>
+<div class="wrap paper">
+  <div class="abstract">
+    <h2>Abstract</h2>
+    <p>Multi-agent LLM systems increasingly deliberate asynchronously: rounds close on deadlines, or agents respond to messages as they arrive. Existing robustness fixes target permutation invariance, making a single aggregation step independent of message order. We argue that deliberation needs a stronger property, schedule invariance: the distribution of group outcomes should barely change across admissible delivery schedules. Permutation invariance at every step does not imply schedule invariance, because the schedule also decides what each agent has seen when it speaks, which changes the messages of later rounds. We formalize schedule invariance under partial synchrony for barrier, deadline and event-driven protocols. We then study schedule-only adversaries that cannot alter, forge, inject or drop messages but control delivery order and timing, such as an orchestrator or message-bus operator, and a rushing participant that waits to read the other agents’ messages before answering. We measure steering power, the attack’s success beyond what benign asynchrony already causes, using matched controls that separate scheduling effects from content effects, and we evaluate a ladder of defenses.</p><p>In a pilot with five GPT-4o-mini agents debating MMLU-Pro questions under a deadline protocol, a schedule-only orchestrator shifted the group’s final answer to an attacker-chosen option on 23% of questions, against an 8% baseline from random benign schedules. This shows steering power well above benign asynchrony. We are extending this to barrier and event-driven protocols and evaluating defenses.</p>
+  </div>
+  <aside class="notes" aria-label="Paper details">
+    <dl>
+      <dt>Status</dt><dd>In progress</dd>
+      
+      <dt>Authors</dt><dd>S. Pandit, <strong>J. Tasneem</strong>, M. A. Adnan</dd>
+      <dt>Research thrust</dt><dd><a href="../research.html#agent-security">Security of LLM agent systems</a></dd>
+      
+      <dt>Keywords</dt><dd><ul class="kw"><li>Multi-agent LLM systems</li><li>Asynchrony</li><li>Schedule invariance</li><li>Adversarial scheduling</li></ul></dd>
+      <dt>Related work</dt><dd><ul class="rel"><li><a href="agentrain.html">AgentRain</a></li></ul></dd>
+    </dl>
+  </aside>
+</div>
+<div class="wrap after">
+  
+<figure class="fig wide" id="figure">
+  <div class="scroll fig-box"><svg class="svg" viewBox="0 0 720 280" role="img" aria-label="Five agents send messages to an orchestrator that controls delivery order. The same five messages delivered in a benign order lead to answer B; delivered in the attacker’s order they lead to answer D."><text x="50" y="22" class="tm" text-anchor="middle">agents</text><circle cx="50" cy="50" r="16" class="f-p1"/><text x="50" y="55" class="tb" text-anchor="middle">A1</text><line x1="68" y1="50" x2="170.9" y2="145.2" class="s-mut" stroke-width="1.2" fill="none"/><polygon points="176,150 173,142.9 168.7,147.6" class="f-mut"/><circle cx="50" cy="98" r="16" class="f-p1"/><text x="50" y="103" class="tb" text-anchor="middle">A2</text><line x1="68" y1="98" x2="169.7" y2="147" class="s-mut" stroke-width="1.2" fill="none"/><polygon points="176,150 171.1,144.1 168.3,149.8" class="f-mut"/><circle cx="50" cy="146" r="16" class="f-p1"/><text x="50" y="151" class="tb" text-anchor="middle">A3</text><line x1="68" y1="146" x2="169" y2="149.7" class="s-mut" stroke-width="1.2" fill="none"/><polygon points="176,150 169.1,146.6 168.9,152.9" class="f-mut"/><circle cx="50" cy="194" r="16" class="f-p1"/><text x="50" y="199" class="tb" text-anchor="middle">A4</text><line x1="68" y1="194" x2="169.5" y2="152.6" class="s-mut" stroke-width="1.2" fill="none"/><polygon points="176,150 168.3,149.7 170.7,155.6" class="f-mut"/><circle cx="50" cy="242" r="16" class="f-p1"/><text x="50" y="247" class="tb" text-anchor="middle">A5</text><line x1="68" y1="242" x2="170.7" y2="154.5" class="s-mut" stroke-width="1.2" fill="none"/><polygon points="176,150 168.6,152.1 172.7,156.9" class="f-mut"/><rect x="180" y="110" width="130" height="80" rx="8" class="f-ink"/><text x="245" y="146" class="ti tb" text-anchor="middle">orchestrator</text><text x="245" y="166" class="ti" text-anchor="middle">sets the order</text><line x1="312" y1="140" x2="352.2" y2="101.5" class="s-mut" stroke-width="1.6" fill="none"/><polygon points="358,96 349.7,98.9 354.7,104.1" class="f-mut"/><line x1="312" y1="160" x2="352.8" y2="207.9" class="s-mut" stroke-width="1.6" fill="none"/><polygon points="358,214 355.6,205.6 350.1,210.2" class="f-mut"/><text x="364" y="70" class="tm">benign schedule</text><rect x="364" y="80" width="38" height="30" rx="4" class="f-p2"/><text x="383" y="100" text-anchor="middle">m1</text><rect x="408" y="80" width="38" height="30" rx="4" class="f-p2"/><text x="427" y="100" text-anchor="middle">m2</text><rect x="452" y="80" width="38" height="30" rx="4" class="f-p2"/><text x="471" y="100" text-anchor="middle">m3</text><rect x="496" y="80" width="38" height="30" rx="4" class="f-p2"/><text x="515" y="100" text-anchor="middle">m4</text><rect x="540" y="80" width="38" height="30" rx="4" class="f-p2"/><text x="559" y="100" text-anchor="middle">m5</text><line x1="586" y1="95" x2="612" y2="95" class="s-mut" stroke-width="1.6" fill="none"/><polygon points="620,95 612,91.4 612,98.6" class="f-mut"/><text x="626" y="100" class="tb">answer B</text><text x="364" y="190" class="ta">schedule chosen by the attacker</text><rect x="364" y="200" width="38" height="30" rx="4" class="f-accs"/><text x="383" y="220" text-anchor="middle">m4</text><rect x="408" y="200" width="38" height="30" rx="4" class="f-accs"/><text x="427" y="220" text-anchor="middle">m1</text><rect x="452" y="200" width="38" height="30" rx="4" class="f-accs"/><text x="471" y="220" text-anchor="middle">m5</text><rect x="496" y="200" width="38" height="30" rx="4" class="f-accs"/><text x="515" y="220" text-anchor="middle">m3</text><rect x="540" y="200" width="38" height="30" rx="4" class="f-accs"/><text x="559" y="220" text-anchor="middle">m2</text><line x1="586" y1="215" x2="612" y2="215" class="s-acc" stroke-width="1.6" fill="none"/><polygon points="620,215 612,211.4 612,218.6" class="f-acc"/><text x="626" y="220" class="ta tb">answer D</text><text x="364" y="266" class="tm">Same messages, different delivery order</text></svg></div>
+  <figcaption>Illustrative example. A schedule-only adversary cannot change any message, only when each one is delivered. The same messages in a different order can lead the group to a different final answer.</figcaption>
+</figure>
+  <section class="results-sec" aria-labelledby="res-h"><h2 id="res-h">Results at a glance</h2><div class="results"><div class="chart"><h3>Questions where the group’s final answer moved to the attacker’s option (%)</h3>
+      <div class="row">
+        <span class="lab">Schedule-only orchestrator</span>
+        <span class="track"><span class="fill acc" style="width:76.7%"></span></span>
+        <span class="val">23</span>
+      </div>
+      <div class="row">
+        <span class="lab">Random benign schedules</span>
+        <span class="track"><span class="fill" style="width:26.7%"></span></span>
+        <span class="val">8</span>
+      </div><p class="note">Pilot: five GPT-4o-mini agents debating MMLU-Pro questions under a deadline protocol.</p></div></div></section>
+  
+  <nav class="pager" aria-label="More research">
+    <a class="prev" href="agentrain.html"><small>Previous</small>AgentRain</a>
+    <a class="next" href="../research.html"><small>Back to</small>All research</a>
+  </nav>
+</div>
+</article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <p class="foot-name">Jarin Tasneem</p>
+      <p>Security and privacy of systems · Trustworthy AI</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="mailto:jarintasneem248@gmail.com">jarintasneem248@gmail.com</a></li>
+      <li><a href="https://scholar.google.com/citations?user=Gl9Eti8AAAAJ&amp;hl=en" rel="noopener">Google Scholar</a></li>
+      <li><a href="https://github.com/madnimba" rel="noopener">GitHub</a></li>
+    </ul>
+    <p class="foot-small">© 2026 Jarin Tasneem · Last updated December 2026</p>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>

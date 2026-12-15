@@ -1,0 +1,15 @@
+{
+  "name": "jarin-tasneem-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal academic website of Jarin Tasneem",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "serve": "node src/serve.mjs",
+    "dev": "node src/build.mjs && node src/serve.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

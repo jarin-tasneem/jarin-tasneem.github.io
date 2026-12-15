@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DriftGhost · Jarin Tasneem</title>
+<meta name="claude:search" content="Research paper page with the full abstract, a schematic figure, key results and paper details: DriftGhost: Fake-Drift Attacks against Drift-Adaptive Federated Learning.">
+<meta name="description" content="One malicious client fakes concept drift to force false cluster merges or fragment honest clients in drift-adaptive federated learning. DriftGuard keeps the damage under three points.">
+<meta name="author" content="Jarin Tasneem">
+<meta property="og:type" content="article">
+<meta property="og:title" content="DriftGhost · Jarin Tasneem">
+<meta property="og:description" content="One malicious client fakes concept drift to force false cluster merges or fragment honest clients in drift-adaptive federated learning. DriftGuard keeps the damage under three points.">
+<meta property="og:site_name" content="Jarin Tasneem">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0e18" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"DriftGhost: Fake-Drift Attacks against Drift-Adaptive Federated Learning","name":"DriftGhost: Fake-Drift Attacks against Drift-Adaptive Federated Learning","author":[{"@type":"Person","name":"Jarin Tasneem"},{"@type":"Person","name":"K. Samiee"}],"abstract":"Drift-adaptive federated learning methods such as FedDrift handle concept drift by detecting clients whose data distribution has changed and regrouping them into separate cluster models. This regrouping creates an attack surface that standard poisoning analyses miss, because the server’s clustering decisions rely on what clients report.\n\nWe present DriftGhost, a family of attacks in which one malicious client fakes its drift to manipulate clustering. The attacker can do two things. It can force a false merge into an honest cluster, or it can fragment honest clients into smaller, weaker cluster models. We trace both attacks to FedDrift’s shared detection-and-merge threshold and its sample-count weighting after a merge. We also identify a structural trade-off: raising the poisoning rate strengthens the attack but makes the attacker more likely to be ejected from its cluster.\n\nOn SEA-4, MNIST-4, and MNIST-R with 10 clients, a single attacker that follows its group’s drift trajectory keeps its cluster membership in 94% of rounds. It lowers the honest cluster’s accuracy by 18–31 points through false merges. Through fragmentation, it raises the number of cluster models from 4 to 9 and lowers mean accuracy by 12 points. A naive label-flipping attacker is ejected within 3 rounds and causes less than 2 points of damage. We also propose DriftGuard, which checks reported drift for consistency over time. It limits damage to under 3 points while raising the false-positive rate on honest drift by only 1.5%.","keywords":"Federated learning, Concept drift, Clustering, Poisoning attacks, Healthcare"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Jarin Tasneem</a>
+    <nav class="nav scroll" aria-label="Primary"><a href="../research.html" aria-current="page">Research</a><a href="../publications.html">Publications</a><a href="../experience.html">Experience</a><a href="../teaching.html">Teaching</a><a href="../about.html">About</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<article>
+<header class="phead band paper-head">
+  <div class="wrap">
+    <p class="crumbs"><a href="../research.html">Research</a><span aria-hidden="true">/</span><a href="../research.html#federated-learning">Byzantine robustness in federated learning</a></p>
+    <p class="pmeta"><span class="tag review">Under review</span><span class="muted">Under review at IEEE S&amp;P</span></p>
+    <h1>DriftGhost: Fake-Drift Attacks against Drift-Adaptive Federated Learning</h1>
+    <p class="authors big"><strong>J. Tasneem</strong>, K. Samiee</p>
+    
+  </div>
+</header>
+<div class="wrap paper">
+  <div class="abstract">
+    <h2>Abstract</h2>
+    <p>Drift-adaptive federated learning methods such as FedDrift handle concept drift by detecting clients whose data distribution has changed and regrouping them into separate cluster models. This regrouping creates an attack surface that standard poisoning analyses miss, because the server’s clustering decisions rely on what clients report.</p><p>We present DriftGhost, a family of attacks in which one malicious client fakes its drift to manipulate clustering. The attacker can do two things. It can force a false merge into an honest cluster, or it can fragment honest clients into smaller, weaker cluster models. We trace both attacks to FedDrift’s shared detection-and-merge threshold and its sample-count weighting after a merge. We also identify a structural trade-off: raising the poisoning rate strengthens the attack but makes the attacker more likely to be ejected from its cluster.</p><p>On SEA-4, MNIST-4, and MNIST-R with 10 clients, a single attacker that follows its group’s drift trajectory keeps its cluster membership in 94% of rounds. It lowers the honest cluster’s accuracy by 18–31 points through false merges. Through fragmentation, it raises the number of cluster models from 4 to 9 and lowers mean accuracy by 12 points. A naive label-flipping attacker is ejected within 3 rounds and causes less than 2 points of damage. We also propose DriftGuard, which checks reported drift for consistency over time. It limits damage to under 3 points while raising the false-positive rate on honest drift by only 1.5%.</p>
+  </div>
+  <aside class="notes" aria-label="Paper details">
+    <dl>
+      <dt>Status</dt><dd>Under review</dd>
+      <dt>Venue</dt><dd>Under review at IEEE S&amp;P</dd>
+      <dt>Authors</dt><dd><strong>J. Tasneem</strong>, K. Samiee</dd>
+      <dt>Research thrust</dt><dd><a href="../research.html#federated-learning">Byzantine robustness in federated learning</a></dd>
+      <dt>Context</dt><dd>Fatima Fellowship for Global AI Research, mentored by Kaveh Samiee, as part of a study of concept drift in healthcare federated learning.</dd>
+      <dt>Keywords</dt><dd><ul class="kw"><li>Federated learning</li><li>Concept drift</li><li>Clustering</li><li>Poisoning attacks</li><li>Healthcare</li></ul></dd>
+      <dt>Related work</dt><dd><ul class="rel"><li><a href="breaking-cross-view-associations.html">Breaking Cross-View Associations</a></li><li><a href="latent-cluster-reassignment.html">Consistent Latent-Cluster Reassignment</a></li></ul></dd>
+    </dl>
+  </aside>
+</div>
+<div class="wrap after">
+  
+<figure class="fig wide" id="figure">
+  <div class="scroll fig-box"><svg class="svg" viewBox="0 0 720 280" role="img" aria-label="Two panels. False merge: a malicious client fakes drift and joins a cluster of four honest clients. Fragmentation: four cluster models become nine smaller ones."><line x1="360" y1="16" x2="360" y2="284" class="s-rule" stroke-width="1" fill="none"/><text x="20" y="26" class="tb">False merge</text><text x="20" y="46" class="tm">The attacker fakes drift to join an honest cluster</text><circle cx="140" cy="162" r="66" class="f-soft s-rule"/><circle cx="115" cy="142" r="9" class="f-ink"/><circle cx="165" cy="140" r="9" class="f-ink"/><circle cx="118" cy="186" r="9" class="f-ink"/><circle cx="166" cy="182" r="9" class="f-ink"/><circle cx="298" cy="112" r="18" class="s-acc" fill="none" stroke-dasharray="4 3"/><circle cx="298" cy="112" r="10" class="f-acc"/><text x="298" y="82" class="ta tb" text-anchor="middle">attacker</text><line x1="282" y1="122" x2="215.4" y2="149" class="s-acc" stroke-width="2" fill="none" stroke-dasharray="5 4"/><polygon points="208,152 216.8,152.3 214.1,145.7" class="f-acc"/><text x="140" y="252" class="tm" text-anchor="middle">honest cluster</text><text x="380" y="26" class="tb">Fragmentation</text><text x="380" y="46" class="tm">Honest clients split into more, weaker models</text><circle cx="420" cy="120" r="22" class="f-p2 s-mut"/><circle cx="470" cy="120" r="22" class="f-p2 s-mut"/><circle cx="420" cy="170" r="22" class="f-p2 s-mut"/><circle cx="470" cy="170" r="22" class="f-p2 s-mut"/><text x="445" y="226" text-anchor="middle">4 cluster models</text><line x1="508" y1="145" x2="570" y2="145" class="s-acc" stroke-width="2" fill="none"/><polygon points="578,145 570,141.4 570,148.6" class="f-acc"/><circle cx="543" cy="124" r="8" class="f-acc"/><circle cx="608" cy="113" r="13" class="f-p2 s-mut"/><circle cx="640" cy="113" r="13" class="f-p2 s-mut"/><circle cx="672" cy="113" r="13" class="f-p2 s-mut"/><circle cx="608" cy="145" r="13" class="f-p2 s-mut"/><circle cx="640" cy="145" r="13" class="f-p2 s-mut"/><circle cx="672" cy="145" r="13" class="f-p2 s-mut"/><circle cx="608" cy="177" r="13" class="f-p2 s-mut"/><circle cx="640" cy="177" r="13" class="f-p2 s-mut"/><circle cx="672" cy="177" r="13" class="f-p2 s-mut"/><text x="640" y="226" text-anchor="middle">9 cluster models</text></svg></div>
+  <figcaption>Schematic. A single client fakes drift either to force a false merge into an honest cluster, or to fragment honest clients into more, weaker cluster models (from 4 to 9 in the experiments).</figcaption>
+</figure>
+  <section class="results-sec" aria-labelledby="res-h"><h2 id="res-h">Results at a glance</h2><div class="results"><div class="figs wide" style="--cols:4"><div><b>94%</b><span>of rounds in which the attacker keeps its cluster membership</span></div><div><b>18–31 pts</b><span>accuracy lost by the honest cluster through false merges</span></div><div><b>12 pts</b><span>mean accuracy lost through fragmentation</span></div><div><b>&lt; 3 pts</b><span>damage with DriftGuard, at 1.5% more false positives on honest drift</span></div></div></div></section>
+  
+  <nav class="pager" aria-label="More research">
+    <a class="prev" href="gonit-agent.html"><small>Previous</small>Gonit Agent</a>
+    <a class="next" href="agentrain.html"><small>Next</small>AgentRain</a>
+  </nav>
+</div>
+</article>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <p class="foot-name">Jarin Tasneem</p>
+      <p>Security and privacy of systems · Trustworthy AI</p>
+    </div>
+    <ul class="foot-links">
+      <li><a href="mailto:jarintasneem248@gmail.com">jarintasneem248@gmail.com</a></li>
+      <li><a href="https://scholar.google.com/citations?user=Gl9Eti8AAAAJ&amp;hl=en" rel="noopener">Google Scholar</a></li>
+      <li><a href="https://github.com/madnimba" rel="noopener">GitHub</a></li>
+    </ul>
+    <p class="foot-small">© 2026 Jarin Tasneem · Last updated December 2026</p>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
